@@ -1,0 +1,8 @@
+{
+  "name": "Remix syntax bridge",
+  "description": "Native Roman Urdu and Pure Urdu compiler with distinct syntax highlighting, custom font styling, and a real-time AI coding and syntax debugging assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

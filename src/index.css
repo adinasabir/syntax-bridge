@@ -1,0 +1,70 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono-code: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    --font-urdu-nastaliq: "Noto Nastaliq Urdu", "Noto Naskh Arabic", serif;
+    --font-urdu-naskh: "Noto Naskh Arabic", "Amiri", sans-serif;
+    --sb-track: #E5E7EB;
+    --sb-thumb: #9CA3AF;
+    --sb-thumb-hover: #6B7280;
+    --err-underline: #DC2626;
+  }
+
+  .dark {
+    --sb-track: #26292E;
+    --sb-thumb: #464B53;
+    --sb-thumb-hover: #5A606A;
+    --err-underline: #F87171;
+  }
+
+  body {
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom IDE scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--sb-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--sb-thumb);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--sb-thumb-hover);
+}
+
+/* Editor overlay synchronization */
+.editor-layer {
+  font-variant-ligatures: none;
+  tab-size: 2;
+  white-space: pre;
+  word-wrap: normal;
+  overflow-wrap: normal;
+}
+
+.syntax-error-underline {
+  text-decoration-line: underline;
+  text-decoration-style: wavy;
+  text-decoration-color: var(--err-underline);
+  text-underline-offset: 4px;
+}

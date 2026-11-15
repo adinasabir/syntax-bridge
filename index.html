@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/assets/aistudio/SyntaxBridge_Laptop_Logo__15__8d18c358.png" />
+    <title>SYNTAX BRIDGE — Roman Urdu &amp; Pure Urdu Native Compiler</title>
+    <meta
+      name="description"
+      content="Native Roman Urdu and Pure Urdu compiler with distinct syntax highlighting, custom font styling, and a real-time AI coding and syntax debugging assistant."
+    />
+    <meta property="og:title" content="SYNTAX BRIDGE — Roman Urdu &amp; Pure Urdu Native Compiler" />
+    <meta
+      property="og:description"
+      content="Native Roman Urdu and Pure Urdu compiler with distinct syntax highlighting, custom font styling, and a real-time AI coding and syntax debugging assistant."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fira+Code:wght@400;500;600;700&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('syntax-bridge-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F3F4F6] text-[#111827] dark:bg-[#2B2E33] dark:text-[#ECEFF4] antialiased selection:bg-[#38BDF8]/25 selection:text-[#111827] dark:selection:text-[#ECEFF4] transition-colors duration-150">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
